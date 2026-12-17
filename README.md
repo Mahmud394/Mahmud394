@@ -88,7 +88,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahmud394&theme=tokyonight&hide_border=true" width="65%"/>
+  <img src="https://streak-stats.demolab.com/?user=mahmud394&theme=tokyonight&hide_border=true" width="65%"/>
 </p>
 
 <p align="center">

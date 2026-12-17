@@ -64,6 +64,22 @@
 
 <br/>
 
+### 📈 Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mahmud394&theme=tokyo-night&hide_border=true&area=true" width="90%"/>
+</p>
+
+<br/>
+
+### 🧊 3D Contribution Calendar
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="90%"/>
+</p>
+
+<br/>
+
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -77,6 +93,14 @@
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=mahmud394&theme=tokyonight&no-frame=true&row=1&column=6"/>
+</p>
+
+<br/>
+
+### 💭 Quote of the Day
+
+<p align="center">
+  <img src="https://readme-daily-quotes.vercel.app/api?category=programming&theme=github_dark" width="80%"/>
 </p>
 
 <br/>
